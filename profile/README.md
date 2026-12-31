@@ -2,7 +2,7 @@
 
 [公式サイト](https://viuk-light.org/) · [VIUK-Lightのオモイ](https://viuk-light.org/about.html) · [お知らせ](https://viuk-light.org/news.html) · <a href="https://x.com/VIUK_Light"><img src="https://abs.twimg.com/responsive-web/client-web/icon-default.522d363a.png" alt="VIUK-Lightの公式X（@VIUK_Light）" width="24" height="24" align="center"></a>
 
-VIUK-Lightは、オープンソースソフトウェアの開発を通じて社会をより良くすることを目指す開発組織です。技術で人や社会の役に立つプロダクトや知見を生み出します。現在は法人ではありませんが、今後は法人化し、より大きな組織へと成長することを目指しています。
+VIUK-Lightは、オープンソースソフトウェアの開発を通じて社会をより良くすることを目指しています。技術で人や社会の役に立つプロダクトや知見を生み出します。現在は法人ではありませんが、今後は法人化を目指しています。
 
 現在は、質問カードの **Omoi** と **Omoi for Series** を中心に開発しています。どちらも広告はなく、ブラウザで無料で使えます。
 
@@ -16,7 +16,7 @@ VIUK-Lightは、オープンソースソフトウェアの開発を通じて社�
 
 友だちとの約束、学校のルール、介護や教育に税金をどう使うか。社会や価値観について話せる問いが1,000問以上あります。**Omoi Live** では、一人ひとりが自分の端末で考えを書いてから、みんなの意見を見比べられます。
 
-**Omoi Kids**（v3.1）は、小学校低学年の子どもと一緒に読める、絵とふりがな付きのカードです。**Omoi School**（v3.1）では、先生がクラスに合わせて問いを編集し、教室に映したり、ワークシートにして配ったりできます。
+**Omoi v3.1** には、小学校低学年の子どもと一緒に読める、絵とふりがな付きのカード **Omoi Kids** や、先生がクラスに合わせて問いを編集し、教室に映したり、ワークシートにして配ったりできる **Omoi School** もあります。
 
 [Omoiを開く](https://omoi.viuk-light.org/) · [授業で使う](https://viuk-light.org/omoi-school.html) · [ソースコード](https://github.com/VIUK-Light/Omoi)
 
