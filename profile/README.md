@@ -1,91 +1,33 @@
 # VIUK-Light
 
-> **暗闇を照らす。明るい未来へ。**
+[公式サイト](https://viuk-light.org/) · [VIUK-Lightのオモイ](https://viuk-light.org/about.html) · [お知らせ](https://viuk-light.org/news.html) · <a href="https://x.com/VIUK_Light"><img src="https://abs.twimg.com/responsive-web/client-web/icon-default.522d363a.png" alt="VIUK-Lightの公式X（@VIUK_Light）" width="24" height="24" align="center"></a>
 
-VIUK-Lightは、GitHub Organizationとして活動する、**法人ではない独立したオープンソース開発組織**です。SwiftUIアプリ、Webアプリ、オンデバイスAI、生成AI、AIモデル・データセットを開発しています。
+VIUK-Lightは、質問カードの **Omoi** と **Omoi for Series** をつくる独立した開発プロジェクトです。どちらも広告はなく、ブラウザで無料で使えます。
 
-現在は、社会や価値観、身近な関係について対話するための**Omoiシリーズ**を中心に開発しています。
+> 公園に水飲み場とベンチ。どちらか一つしか作れないなら、どうやって決める？
 
-便利さや性能だけではなく、**安全性、透明性、プライバシー、利用者の意思と尊厳**を重視しています。技術によって人を必要以上に引き留めたり、不安や孤独につけ込んだりするのではなく、人が自分で考え、選び、前へ進むための選択肢をつくります。
+「公園によく来る人に聞いてみよう」。でも、休める場所がなくて公園に来られない人がいたら？
 
-## Projects
+ふだんは話題にしにくいことも、一枚のカードを見せて「これ、どう思う？」と聞いてみる。そこから、身近な人が何を大切にしているのかが見えてきます。
 
-### Active development
+## Omoi
 
-- [Omoi — 社会や価値観について話すための質問カード](https://github.com/VIUK-Light/Omoi)
-- [Omoi for — Couples / Family / Friendsのための会話プロダクト群](https://github.com/VIUK-Light/Take-for)
+友だちとの約束、学校のルール、介護や教育に税金をどう使うか。社会や価値観について話せる問いが1,000問以上あります。**Omoi Live** では、一人ひとりが自分の端末で考えを書いてから、みんなの意見を見比べられます。
 
-### Maintenance
+**Omoi Kids**（v3.1）は、小学校低学年の子どもと一緒に読める、絵とふりがな付きのカードです。**Omoi School**（v3.1）では、先生がクラスに合わせて問いを編集し、教室に映したり、ワークシートにして配ったりできます。
 
-- [Kizuna — キャラクターとの関係と物語](https://github.com/VIUK-Light/Kizuna)  
-  新機能開発は最小限とし、主に重大な不具合やセキュリティ上の問題への対応を行います。
+[Omoiを開く](https://omoi.viuk-light.org/) · [授業で使う](https://viuk-light.org/omoi-school.html) · [ソースコード](https://github.com/VIUK-Light/Omoi)
 
-## What we build
+## Omoi for Series
 
-### Responsible AI
+恋人とお互いの答えを当て合う **Couples**、家族や友だちと遊ぶ **Us**、大人のふたりで性や身体について話す **Adults**、ひとりで自分の気持ちを振り返る **Self-Care** があります。
 
-- 利用者の意思や判断を奪わないAI体験
-- 依存や感情操作を目的にしないキャラクターAI
-- ローカルモデルと外部APIを選択・分離できる設計
-- モデル、接続先、記憶、保存データを利用者が管理できる構成
-- 安全性を理由に体験をすべて失わせず、危険度と文脈に応じて対応する設計
+「この写真、ストーリーに載せていい？」。**Teens**（v3.1）では、中高生に身近な出来事を描いた物語の中で、主人公の返事を選びます。その言葉は相手にどう届いたのか、同じ場面を相手の視点から読み返せます。
 
-### Privacy-conscious applications
+[シリーズを選ぶ](https://omoi-for.viuk-light.org/) · [遊び方を見る](https://viuk-light.org/omoi-for.html) · [ソースコード](https://github.com/VIUK-Light/Omoi-for-Series)
 
-- 必要以上の個人情報を収集しない
-- 端末内処理とローカル保存を優先する
-- 認証情報や秘密情報をソースコードへ含めない
-- 保存、削除、書き出し、バックアップを利用者自身が管理できるようにする
-- 機密性の高いデータを扱う機能では、制限と未検証事項を明示する
+## 開発に参加する
 
-### Open development
+「この聞き方だと、片方の答えを選びにくい」といった指摘や、新しい問いの提案も歓迎します。公開のIssueやPull Requestには、会話の内容や個人情報を書かないでください。
 
-- アプリケーション、AIモデル、データセット、設計思想を可能な範囲で公開する
-- 成果だけでなく、失敗、制限、残存リスクも記録する
-- Issue、Pull Request、レビューを通じて改善する
-- 第三者のサービス、API、データ、権利、利用規約を尊重する
-
-## Principles
-
-VIUK-Lightでは、次のような設計を避けます。
-
-- 不安を与えてアプリへ戻らせる
-- AIだけを頼るよう促す
-- 継続日数、ランキング、過度な通知で利用を強制する
-- AIを人間だと偽り、できない行動を実行したように見せる
-- 点数だけで病名、重症度、他人の感情を断定する
-- 問題、限界、外部通信、データ利用を隠す
-- 許可されていない方法で第三者のシステムを操作する
-
-技術的に可能であることと、実際に行ってよいことは同じではありません。新しい機能を実装する際は、利用者だけでなく、サービス運営者、開発者、社会全体への影響も検討します。
-
-## Technology
-
-主に次の技術領域で開発しています。
-
-- Swift / SwiftUI / SwiftData
-- iOS / iPadOS / macOS / Mac Catalyst
-- Web applications
-- Local AI / On-device AI
-- Generative AI applications
-- Model and dataset development
-- GitHub Actionsによるテストと自動化
-
-## Contributing
-
-バグ報告、機能提案、ドキュメント改善、翻訳、テスト、Pull Requestを歓迎します。
-
-参加する前に、各リポジトリのREADME、ライセンス、Issue、コントリビューション方針を確認してください。プロジェクトによって、対応OS、Xcodeバージョン、モデルファイル、外部APIなどの要件が異なります。
-
-Issueへログやスクリーンショットを投稿する際は、次の情報を除いてください。
-
-- APIキー、アクセストークン、認証情報
-- 日記、会話履歴、健康情報などの機密データ
-- 第三者の個人情報
-- 非公開のモデル、データセット、サービス情報
-
-## Background
-
-VIUKという名前は、2022年に個人のプログラミング活動から始まりました。小さなアプリ開発から、SwiftUI、オンデバイスAI、生成AI、モデル・データセット開発へ活動範囲が広がり、現在のVIUK-Lightにつながっています。
-
-一人のために作られた小さな技術であっても、その人の未来を少し明るくできるなら、そこには意味があります。ただし、他者の権利、安全、信頼を踏み越えてまで実現することはしません。
+[参加方法を見る](https://viuk-light.org/contribute.html) · [公式サイトのリポジトリ](https://github.com/VIUK-Light/VIUK-Light.github.io)
